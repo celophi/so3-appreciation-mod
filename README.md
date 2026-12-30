@@ -85,6 +85,9 @@ You can save like normal. The save list and the story will still show the charac
 
 ## How to install
 
+> [!WARNING]
+> **Back up your ISOs before you patch them!** Delta Patcher changes the file you give it, and there is no undo. Keep an untouched copy of both discs somewhere safe. You'll also need them for future updates, because new patches only work on the original ISO and not on one that's already patched.
+
 You need an ISO of your own game discs. The patches only work with the versions in this list, and the mod has two patches for each release because the game has two discs. Please patch both.
 
 | Your disc | Patch | MD5 of the original ISO |
@@ -95,7 +98,7 @@ You need an ISO of your own game discs. The patches only work with the versions 
 | Japanese Director's Cut, disc 2 | `SO3-Appreciation-Mod-JP-SLPM-65438-disc2.xdelta` | `209ac9e271595451b16e1b10ea954f8e` |
 
 1. Download the two patches for your version from the [Releases](https://github.com/celophi/so3-appreciation-mod/releases) page.
-2. Make a copy of your ISO, and only patch the copy. Delta Patcher replaces the file you give it, so this keeps your original safe.
+2. Make a copy of your ISO, and only patch the copy.
 3. Get [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases) (Windows, Mac and Linux). You need version 3.1.5 or newer, because older ones can't handle files this big.
 4. Choose the copy as the original file, choose the matching patch, and press "Apply patch".
 5. Do the same with the other disc, and play!
