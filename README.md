@@ -59,7 +59,7 @@ Softer light on faces, skies where there used to be black, and no more walls blo
 
 Yes, really! (I know, this is what you've all been waiting for right?) Fight side by side with everyone's favorite guild receptionist, with her own voice, portraits, stats and spells. Swap her in with triangle in the Replace menu.
 
-<img src="images/welch_battle.gif" width="480" alt="Welch fighting next to Fayt and Sophia">
+<img src="images/welch_battle.gif" width="480" alt="Welch winning a battle">
 
 ## Welch
 
